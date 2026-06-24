@@ -90,7 +90,7 @@
 
 ## 🌐 Connect With Me
 
-* LinkedIn: [[Add Your LinkedIn URL](https://www.linkedin.com/in/avni-gupta-186366281)]
+* LinkedIn: [(https://www.linkedin.com/in/avni-gupta-186366281)]
 * GitHub: https://github.com/Avni7719
 * Email: [avnim9247@gmail.com](mailto:avnim9247@gmail.com)
 
